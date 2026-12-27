@@ -28,7 +28,7 @@ export default function FaqSection({ faqs = site.faqs, district }: FaqProps) {
               <p className="font-bold">Farklı bir sorunuz mu var?</p>
               <a href={createWhatsAppUrl(district ? `Merhaba, ${district} için kiralama hakkında bir sorum var.` : "Merhaba, kiralama hizmetlerinizle ilgili bir sorum var.")}
                 className="mt-3 inline-flex items-center gap-2 text-sm font-bold text-whatsapp hover:text-whatsapp-hover hover:underline">
-                <MessageCircle size={20} aria-hidden="true" /> WhatsApp&apos;tan Sorun
+                <MessageCircle size={20} aria-hidden="true" /> WhatsApp’tan Sorun
               </a>
             </div>
           </div>

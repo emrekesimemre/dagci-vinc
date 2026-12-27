@@ -30,16 +30,13 @@ export default function QuoteSelector() {
                 <legend className="mb-3 font-heading text-xl font-bold">
                   <span className="mr-3 text-signal">0{index + 1}</span>{title}
                 </legend>
-                <div className={key === "job"
-                  ? "grid grid-cols-2 gap-1.5 sm:grid-cols-6"
-                  : "flex flex-wrap gap-2"
-                }>
+                <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
                   {choices.map((choice) => (
                     <label
                       key={choice}
                       className={`flex min-h-11 cursor-pointer items-center rounded-lg border border-white/25 bg-navy py-2 text-sm font-semibold transition-colors hover:border-signal has-checked:border-signal has-checked:bg-signal has-checked:text-navy has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-white ${
                         key === "job"
-                          ? "gap-1.5 px-2.5 first:col-span-2 sm:col-span-2 sm:[&:nth-last-child(-n+2)]:col-span-3"
+                          ? "gap-1.5 px-2.5 first:col-span-2 max-sm:h-full sm:flex-none"
                           : "gap-2 px-3"
                       }`}
                     >
@@ -49,7 +46,7 @@ export default function QuoteSelector() {
                         value={choice}
                         checked={selection[key] === choice}
                         onChange={() => setSelection({ ...selection, [key]: choice })}
-                        className="size-4 shrink-0 accent-navy focus-visible:outline-none"
+                        className="size-4 shrink-0 appearance-none rounded-full border border-white/35 bg-transparent bg-clip-content p-[3px] checked:border-navy checked:bg-navy focus-visible:outline-none forced-colors:appearance-auto"
                       />
                       {choice}
                     </label>
@@ -69,10 +66,7 @@ export default function QuoteSelector() {
               </p>
             </div>
             <p className="mt-3 border-t border-white/15 pt-5 text-sm leading-relaxed text-slate-300">
-              Kesin araç ve tonaj seçimi yük ağırlığı ve saha fotoğrafına göre telefonda/WhatsApp&apos;ta netleştirilir.
-            </p>
-            <p className="mt-3 text-xs leading-relaxed text-slate-300">
-              Daha net fiyat için konum, yaklaşık ağırlık ve saha fotoğrafı paylaşabilirsiniz.
+              Konumu, yükün yaklaşık ağırlığını ve saha fotoğrafını paylaşın. Uygun aracı, tonajı ve fiyatı birlikte netleştirelim.
             </p>
             <div className="mt-6 grid gap-3 text-sm">
               <a

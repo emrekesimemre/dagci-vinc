@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, Check, ChevronRight, Forklift, MapPin, Weight } from "lucide-react";
+import { ArrowRight, Check, ChevronRight, MapPin } from "lucide-react";
+import { equipmentIcons } from "@/components/equipmentIcons";
 import ContactActions from "@/components/ContactActions";
 import FaqSection from "@/components/FaqSection";
 import JsonLd from "@/components/JsonLd";
@@ -101,7 +102,7 @@ export default async function DistrictPage({ params }: PageProps<"/[slug]">) {
         </div>
         <div className="space-y-4">
           {site.equipment.map((item) => {
-            const Icon = item.slug === "forklift-kiralama" ? Forklift : Weight;
+            const Icon = equipmentIcons[item.slug];
             return (
               <article key={item.slug} className="rounded-xl border border-slate-200 p-6">
                 <h3 className="flex items-center gap-3 font-heading text-xl font-bold">

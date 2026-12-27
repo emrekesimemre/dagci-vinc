@@ -29,7 +29,7 @@ export default function PrivacyPage() {
           <h2>İletişim ve teklif talepleri</h2>
           <p>
             “Hemen Ara” telefon uygulamanızı, e-posta bağlantısı posta uygulamanızı açar.
-            <a href={createWhatsAppUrl()}> WhatsApp</a> bağlantısı sizi WhatsApp’a yönlendirir.
+            {" "}<a href={createWhatsAppUrl()}>WhatsApp</a> bağlantısı sizi WhatsApp’a yönlendirir.
             Araç seçiminde belirttiğiniz iş türü, ilçe ve süre, bağlantıya hazır mesaj olarak eklenir.
             Mesajı göndermeden önce düzenleyebilirsiniz. WhatsApp’ın kendi gizlilik koşulları geçerlidir.
           </p>

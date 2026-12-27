@@ -13,7 +13,7 @@ export default function ContactSection() {
             <a className="flex items-center gap-3 font-heading text-2xl font-bold lg:text-3xl" href={site.phoneHref}>
               <Phone aria-hidden="true" className="text-signal-hover" /> {site.phoneDisplay}
             </a>
-            <a className="whatsapp-button min-h-12 px-5 text-sm" href={createWhatsAppUrl()}>
+            <a className="whatsapp-button min-h-12 w-full justify-center px-5 text-sm sm:w-auto" href={createWhatsAppUrl()}>
               <MessageCircle size={20} aria-hidden="true" /> WhatsApp
             </a>
             <p className="flex items-center gap-3 border-t border-slate-200 pt-5">
@@ -40,7 +40,7 @@ export default function ContactSection() {
             </a>
             <div>
               <h3 className="font-heading text-3xl font-bold">{site.primaryDistrict}, {site.city}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-slate-300">{site.sloganCorporate}</p>
+              <p className="mt-2 text-sm leading-relaxed text-balance text-slate-300">{site.sloganCorporate}</p>
             </div>
             <div className="grid gap-3">
               <a href={site.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="call-button min-h-12 px-4">

@@ -1,11 +1,17 @@
 "use client";
 
 import { Menu, Phone, X } from "lucide-react";
+import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import LogoLink from "@/components/LogoLink";
 import { navigation, site } from "@/data/site";
 
 export default function Header() {
+  const pathname = usePathname();
+  return <HeaderContent key={pathname} />;
+}
+
+function HeaderContent() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
@@ -20,6 +26,8 @@ export default function Header() {
   useEffect(() => {
     if (!open) return;
     const desktop = matchMedia("(min-width: 64rem)");
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
     const close = () => setOpen(false);
     function onKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") {
@@ -29,16 +37,21 @@ export default function Header() {
     }
     document.addEventListener("keydown", onKeyDown);
     desktop.addEventListener("change", close);
+    window.addEventListener("hashchange", close);
+    window.addEventListener("popstate", close);
     return () => {
+      document.body.style.overflow = previousOverflow;
       document.removeEventListener("keydown", onKeyDown);
       desktop.removeEventListener("change", close);
+      window.removeEventListener("hashchange", close);
+      window.removeEventListener("popstate", close);
     };
   }, [open]);
 
   return (
     <header
       className={`sticky top-0 z-50 border-b text-white transition-all duration-300 ${
-        scrolled || open
+        scrolled && !open
           ? "border-white/15 bg-midnight/95 shadow-lg backdrop-blur-md"
           : "border-white/10 bg-midnight"
       }`}
@@ -77,6 +90,15 @@ export default function Header() {
         >
           {open ? <X /> : <Menu />}
         </button>
+        {open && (
+          <button
+            type="button"
+            tabIndex={-1}
+            aria-label="Menü dışına tıklayarak kapat"
+            className="fixed inset-x-0 top-18 h-[calc(100dvh-4.5rem)] bg-navy/60 backdrop-blur-[2px] lg:hidden"
+            onClick={() => setOpen(false)}
+          />
+        )}
         <nav
           aria-label="Ana menü"
           id="navigation"
@@ -84,7 +106,7 @@ export default function Header() {
             open ? "visible grid-rows-[1fr]" : "invisible grid-rows-[0fr]"
           }`}
         >
-          <div className="flex max-h-[calc(100dvh-9rem)] min-h-0 flex-col overflow-hidden overflow-y-auto px-6 lg:max-h-none lg:flex-row lg:items-center lg:gap-5 lg:overflow-visible lg:px-0 xl:gap-8">
+          <div className="flex max-h-[calc(100dvh-4.5rem)] min-h-0 flex-col overflow-y-auto overscroll-contain px-6 lg:max-h-none lg:flex-row lg:items-center lg:gap-5 lg:overflow-visible lg:px-0 xl:gap-8">
             {navigation.map(({ id, label }) => (
               <a
                 key={id}

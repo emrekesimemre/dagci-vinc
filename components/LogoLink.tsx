@@ -20,6 +20,8 @@ export default function LogoLink({ children, className, onClick }: LogoLinkProps
       event.metaKey || event.ctrlKey || event.shiftKey || event.altKey
     ) return;
 
+    // Klavyeyle odaklanmış bir logoya sonradan tıklandığında halkayı temizle.
+    if (event.detail > 0) event.currentTarget.blur();
     onClick?.();
     if (pathname !== "/") return;
 
@@ -34,7 +36,7 @@ export default function LogoLink({ children, className, onClick }: LogoLinkProps
     <Link
       href="/"
       onClick={handleClick}
-      className={className}
+      className={`${className} focus:not-focus-visible:outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-signal`}
       aria-label={`${site.businessLegalName} ana sayfa`}
     >
       {children}

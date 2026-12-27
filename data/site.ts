@@ -147,7 +147,7 @@ export const site: Site = {
       slug: "manyas-vinc-kiralama",
       name: "Manyas",
       seoTitle: "Manyas Vinç ve Forklift Kiralama | Gönen DAĞCI VİNÇ",
-      seoDescription: "Manyas'ta tarım makineleri, silo parçaları ve konteynerler için çift kırma vinç, depo yükleri için forklift kiralama ve sevk planlaması.",
+      seoDescription: "Manyas’ta tarım makineleri, silo parçaları ve konteynerler için çift kırma vinç, depo yükleri için forklift kiralama ve sevk planlaması.",
       heroTitle: "Manyas Vinç ve Forklift Kiralama",
       heroSubtitle: "Tarla yolundan depo kapısına kadar çalışma alanını birlikte değerlendirelim. Makineniz, konteyneriniz veya paletli yükünüz için uygun aracı planlayalım.",
       introParagraphs: [
@@ -170,7 +170,7 @@ export const site: Site = {
       whatsappMessage: "Merhaba, Manyas'ta vinç kiralamak için fiyat alabilir miyim?",
       meta: {
         title: "Manyas Vinç Kiralama | DAĞCI VİNÇ",
-        description: "Manyas'ta vinç kiralama için işin yapılacağı konumu ve tarihi paylaşarak fiyat alın.",
+        description: "Manyas’ta vinç kiralama için işin yapılacağı konumu ve tarihi paylaşarak fiyat alın.",
       },
     },
     {
@@ -200,7 +200,7 @@ export const site: Site = {
       whatsappMessage: "Merhaba, Biga'da vinç kiralamak istiyorum. Fiyat bilgisi paylaşabilir misiniz?",
       meta: {
         title: "Biga Vinç Kiralama | DAĞCI VİNÇ",
-        description: "Biga'da planladığınız iş için vinç kiralama seçeneklerini ve uygun tarihleri DAĞCI VİNÇ ile görüşün.",
+        description: "Biga’da planladığınız iş için vinç kiralama seçeneklerini ve uygun tarihleri DAĞCI VİNÇ ile görüşün.",
       },
     },
     {
@@ -230,7 +230,7 @@ export const site: Site = {
       whatsappMessage: "Merhaba, Bandırma'daki işim için vinç kiralama teklifi alabilir miyim?",
       meta: {
         title: "Bandırma Vinç Kiralama | DAĞCI VİNÇ",
-        description: "Bandırma'daki vinç kiralama ihtiyacınız için telefon veya WhatsApp üzerinden teklif isteyin.",
+        description: "Bandırma’daki vinç kiralama ihtiyacınız için telefon veya WhatsApp üzerinden teklif isteyin.",
       },
     },
   ],
@@ -238,7 +238,7 @@ export const site: Site = {
   faqs: [
     {
       question: "Hangi ilçelerde hizmet veriyorsunuz?",
-      answer: "Gönen, Manyas, Biga ve Bandırma'da vinç ve forklift kiralama hizmeti veriyoruz.",
+      answer: "Gönen, Manyas, Biga ve Bandırma’da vinç ve forklift kiralama hizmeti veriyoruz.",
     },
     {
       question: "Fiyat almak için hangi bilgileri paylaşmalıyım?",

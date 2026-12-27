@@ -30,7 +30,7 @@ export default function SocialLinks({ showLabels = false }: { showLabels?: boole
       rel="noopener noreferrer"
       aria-label={`${site.businessLegalName} ${name} profili (yeni sekmede açılır)`}
       className={showLabels
-        ? "call-button min-h-12 gap-2 text-sm"
+        ? "inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-white/20 bg-midnight/40 text-sm font-semibold text-white transition-colors hover:border-signal hover:text-signal"
         : "grid size-11 place-items-center rounded-lg border border-white/20 text-white transition-colors hover:border-signal hover:text-signal"}
     >
       <svg viewBox="0 0 24 24" className="size-5" aria-hidden="true">{icon}</svg>

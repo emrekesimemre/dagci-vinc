@@ -1,14 +1,13 @@
 import {
-  ArrowUpRight, Check, Container, Factory, Forklift, HardHat,
-  MessageCircle, Plus, Settings2, Truck,
+  ArrowUpRight, Check, Cog, Container, Factory, HardHat,
+  MessageCircle, Plus, Truck,
 } from "lucide-react";
+import { equipmentIcons } from "@/components/equipmentIcons";
 import ScrollReveal from "@/components/ScrollReveal";
 import { createWhatsAppUrl, site } from "@/data/site";
 
 const icons = {
-  "vinc-kiralama": Truck,
-  "forklift-kiralama": Forklift,
-  makine: Settings2,
+  makine: Cog,
   konteyner: Container,
   nakliye: Truck,
   insaat: HardHat,
@@ -23,7 +22,7 @@ export default function ServicesSection() {
           <h2 className="section-heading">Hizmetlerimiz</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-2">
             {site.equipment.map((item) => {
-              const Icon = icons[item.slug];
+              const Icon = equipmentIcons[item.slug];
               return (
                 <article key={item.slug} className="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
                   {/* TODO: Fotoğraf geldiğinde bu şeritte ikonların yerine <img> kullan. */}
