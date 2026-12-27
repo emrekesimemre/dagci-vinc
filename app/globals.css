@@ -1,26 +1,145 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme inline static {
+  --font-sans: var(--font-jakarta);
+  --font-heading: var(--font-barlow);
+  --color-navy: #0f2537;
+  --color-midnight: #0b1b2b;
+  --color-signal: #f59e0b;
+  --color-signal-hover: #d97706;
+  --color-background: #ffffff;
+  --color-surface: #f8fafc;
+  --color-whatsapp: #15803d;
+  --color-whatsapp-hover: #166534;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  :focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 4px;
+  }
+
+  button {
+    cursor: pointer;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  .section-heading {
+    @apply flex items-center gap-4 font-heading text-3xl font-bold tracking-tight md:text-4xl;
+  }
+
+  .section-heading::before {
+    content: "";
+    @apply h-7 w-1.5 shrink-0 -skew-x-12 bg-signal;
+  }
+
+  .site-width {
+    width: min(100% - 2.5rem, 79rem);
+    margin-inline: auto;
+  }
+
+  @media (min-width: 40rem) {
+    .site-width {
+      width: min(90%, 79rem);
+    }
+  }
+
+  .call-button,
+  .whatsapp-button {
+    @apply inline-flex items-center justify-center gap-2.5 rounded-lg font-bold transition-colors duration-200;
+  }
+
+  .call-button {
+    @apply bg-signal text-navy hover:bg-signal-hover;
+  }
+
+  .whatsapp-button {
+    @apply bg-whatsapp text-white hover:bg-whatsapp-hover;
+  }
+
+  .bg-tech-grid {
+    background-image:
+      radial-gradient(ellipse at 86% 45%, rgb(245 158 11 / 10%), transparent 48%),
+      linear-gradient(rgb(160 198 230 / 4%) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(160 198 230 / 4%) 1px, transparent 1px);
+    background-size: auto, 56px 56px, 56px 56px;
+    background-position: center;
+  }
+
+  .crane-frame {
+    padding: 3%;
+    background: #032137;
+    border: 1px solid rgb(176 204 226 / 30%);
+    box-shadow: 0 20px 60px rgb(0 0 0 / 18%);
+  }
+
+  .crane-frame::after {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border: 3px solid var(--color-signal);
+    mask:
+      linear-gradient(black 0 0) top left,
+      linear-gradient(black 0 0) top right,
+      linear-gradient(black 0 0) bottom left,
+      linear-gradient(black 0 0) bottom right;
+    mask-size: 6% 8%;
+    mask-repeat: no-repeat;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 500ms ease-out, transform 500ms ease-out;
+  }
+
+  .reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+html:has(.lightbox[open]) {
+  overflow: hidden;
+}
+
+.lightbox::backdrop {
+  background: rgb(5 15 25 / 96%);
+}
+
+.lightbox,
+.lightbox::backdrop {
+  transition: opacity 200ms ease, display 200ms allow-discrete, overlay 200ms allow-discrete;
+}
+
+.lightbox:not([open]),
+.lightbox:not([open])::backdrop {
+  opacity: 0;
+}
+
+@starting-style {
+  .lightbox[open],
+  .lightbox[open]::backdrop {
+    opacity: 0;
+  }
 }
