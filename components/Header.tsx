@@ -1,8 +1,8 @@
 "use client";
 
 import { Menu, Phone, X } from "lucide-react";
-import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import LogoLink from "@/components/LogoLink";
 import { navigation, site } from "@/data/site";
 
 export default function Header() {
@@ -47,11 +47,9 @@ export default function Header() {
       }}
     >
       <div className="site-width flex h-18 items-center justify-between gap-4 lg:h-22">
-        <Link
-          href="/"
+        <LogoLink
           onClick={() => setOpen(false)}
           className="flex items-center gap-3 font-heading"
-          aria-label={`${site.businessLegalName} ana sayfa`}
         >
           <span
             aria-hidden="true"
@@ -67,7 +65,7 @@ export default function Header() {
               {site.brandSubline}
             </span>
           </span>
-        </Link>
+        </LogoLink>
         <button
           type="button"
           ref={toggle}

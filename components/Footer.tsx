@@ -1,4 +1,5 @@
 import Link from "next/link";
+import LogoLink from "@/components/LogoLink";
 import SocialLinks from "@/components/SocialLinks";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { createWhatsAppUrl, navigation, site } from "@/data/site";
@@ -8,14 +9,14 @@ export default function Footer() {
     <footer className="bg-tech-grid bg-midnight pb-[calc(5rem+env(safe-area-inset-bottom))] text-sm text-slate-300 md:pb-0">
       <div className="site-width grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1fr_1.15fr_1fr]">
         <div className="sm:col-span-2 lg:col-span-1">
-          <div className="flex items-center gap-4 font-heading font-extrabold">
+          <LogoLink className="flex w-fit items-center gap-4 font-heading font-extrabold">
             {/* TODO: Yuvarlak logo geldiğinde bu alanı public/logo.webp ile değiştir. */}
             <span aria-hidden="true" className="grid size-18 place-items-center rounded-full border-2 border-signal text-3xl text-signal italic">DV</span>
             <p className="text-2xl text-white">
               {site.brandName}
               <span className="block text-xs tracking-[0.3em] text-signal">{site.brandSubline}</span>
             </p>
-          </div>
+          </LogoLink>
           <p className="mt-5 max-w-sm leading-relaxed">
             Gönen, Manyas, Biga ve Bandırma&apos;da çift kırma vinç ve forklift kiralama hizmeti sunuyoruz.
           </p>
