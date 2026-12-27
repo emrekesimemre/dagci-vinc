@@ -29,24 +29,23 @@ export default function ContactSection() {
             )}
           </div>
           <div className="bg-tech-grid flex flex-col justify-center gap-6 bg-navy p-6 text-white lg:p-10">
-            <span className="inline-flex w-fit items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2 text-sm font-bold">
-              Google {site.googleRating} <Star className="size-4 fill-signal text-signal" aria-label="yıldız" />
-            </span>
+            <a
+              href={site.googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Google puanı ${site.googleRating} yıldız. ${site.businessLegalName} profilini Google Haritalar’da aç (yeni sekme)`}
+              className="inline-flex w-fit items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2 text-sm font-bold transition-colors hover:border-signal focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-signal"
+            >
+              Google {site.googleRating} <Star className="size-4 fill-signal text-signal" aria-hidden="true" />
+            </a>
             <div>
               <h3 className="font-heading text-3xl font-bold">{site.primaryDistrict}, {site.city}</h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-300">{site.sloganCorporate}</p>
             </div>
             <div className="grid gap-3">
-              {site.googleMapsUrl ? (
-                <a href={site.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="call-button min-h-12 px-4">
-                  <Navigation size={18} aria-hidden="true" /> Yol Tarifi Al
-                </a>
-              ) : (
-                <span aria-disabled="true" className="flex flex-wrap items-center gap-2 rounded-lg border border-white/20 px-4 py-3 text-sm font-semibold">
-                  <Navigation size={18} aria-hidden="true" /> Yol Tarifi Al
-                  <span className="ml-auto text-xs font-medium text-slate-300">Link teyit ediliyor</span>
-                </span>
-              )}
+              <a href={site.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="call-button min-h-12 px-4">
+                <Navigation size={18} aria-hidden="true" /> Yol Tarifi Al
+              </a>
               <div className="grid grid-cols-1 gap-3 min-[390px]:grid-cols-2">
                 <SocialLinks showLabels />
               </div>

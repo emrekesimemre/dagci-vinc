@@ -51,7 +51,7 @@ type Site = {
   googleRating: string;
   instagramUrl: string;
   facebookUrl: string;
-  googleMapsUrl: string | null;
+  googleMapsUrl: string;
   services: Service[];
   equipment: Equipment[];
   workTypes: WorkType[];
@@ -83,7 +83,7 @@ export const site: Site = {
   googleRating: "5,0",
   instagramUrl: "https://www.instagram.com/dagcivinc/",
   facebookUrl: "https://www.facebook.com/gonendagcivinc/",
-  googleMapsUrl: null, // TODO: Google Haritalar işletme profil bağlantısını ekle.
+  googleMapsUrl: "https://maps.app.goo.gl/F5KyohboaQwsAPtK7",
   services: [
     { slug: "vinc-kiralama", name: "Vinç Kiralama" },
     { slug: "forklift-kiralama", name: "Forklift Kiralama" },
