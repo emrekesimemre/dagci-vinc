@@ -40,6 +40,7 @@ const localBusiness = {
     postalCode: "10900",
     addressCountry: "TR",
   },
+  sameAs: [site.instagramUrl, site.facebookUrl, site.googleMapsUrl].filter((url) => url?.trim()),
   areaServed: serviceAreas,
   // TODO: Gece çalışma koşullarını ve 7/24 hizmet bilgisini teyit et.
   openingHoursSpecification: {

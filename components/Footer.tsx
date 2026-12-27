@@ -1,4 +1,5 @@
 import Link from "next/link";
+import SocialLinks from "@/components/SocialLinks";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { createWhatsAppUrl, navigation, site } from "@/data/site";
 
@@ -18,6 +19,9 @@ export default function Footer() {
           <p className="mt-5 max-w-sm leading-relaxed">
             Gönen, Manyas, Biga ve Bandırma&apos;da çift kırma vinç ve forklift kiralama hizmeti sunuyoruz.
           </p>
+          <div className="mt-4 flex gap-3">
+            <SocialLinks />
+          </div>
         </div>
         <nav aria-label="Alt menü" className="grid grid-cols-2 gap-5">
           <div>

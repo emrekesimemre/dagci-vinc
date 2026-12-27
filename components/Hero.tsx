@@ -26,7 +26,8 @@ export default function Hero() {
             <span className="block text-signal">Vinç &amp; Forklift</span>{" "}
             Kiralama
           </h1>
-          <p className="mt-5 max-w-[32rem] text-base leading-relaxed font-medium text-slate-300 sm:mt-6 sm:text-lg">
+          <p className="mt-5 text-sm font-bold text-signal sm:text-base">{site.sloganShort}</p>
+          <p className="mt-2 max-w-[32rem] text-base leading-relaxed font-medium text-slate-300 sm:text-lg">
             Gönen, Manyas, Biga ve Bandırma&apos;da 8, 10 ve 35 tonluk çift kırma vinç ve forklift kiralıyoruz.
           </p>
           <div className="mt-7 flex flex-wrap gap-2.5 text-sm sm:mt-9 sm:gap-4 sm:text-base">

@@ -1,11 +1,7 @@
-import { Camera, Clock3, Mail, MapPin, MessageCircle, Navigation, Phone, Star } from "lucide-react";
+import { Clock3, Mail, MapPin, MessageCircle, Navigation, Phone, Star } from "lucide-react";
+import SocialLinks from "@/components/SocialLinks";
 import ScrollReveal from "@/components/ScrollReveal";
 import { createWhatsAppUrl, site } from "@/data/site";
-
-const profiles = [
-  { icon: Navigation, label: "Yol Tarifi Al", href: site.googleMapsUrl },
-  { icon: Camera, label: "Instagram", href: site.instagramUrl },
-];
 
 export default function ContactSection() {
   return (
@@ -36,18 +32,24 @@ export default function ContactSection() {
             <span className="inline-flex w-fit items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2 text-sm font-bold">
               Google {site.googleRating} <Star className="size-4 fill-signal text-signal" aria-label="yıldız" />
             </span>
-            <h3 className="font-heading text-3xl font-bold">{site.primaryDistrict}, {site.city}</h3>
+            <div>
+              <h3 className="font-heading text-3xl font-bold">{site.primaryDistrict}, {site.city}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-300">{site.sloganCorporate}</p>
+            </div>
             <div className="grid gap-3">
-              {profiles.map(({ icon: Icon, label, href }) => href ? (
-                <a key={label} href={href} target="_blank" rel="noopener noreferrer" className="call-button min-h-12 px-4">
-                  <Icon size={18} aria-hidden="true" /> {label}
+              {site.googleMapsUrl ? (
+                <a href={site.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="call-button min-h-12 px-4">
+                  <Navigation size={18} aria-hidden="true" /> Yol Tarifi Al
                 </a>
               ) : (
-                <span key={label} aria-disabled="true" className="flex flex-wrap items-center gap-2 rounded-lg border border-white/20 px-4 py-3 text-sm font-semibold">
-                  <Icon size={18} aria-hidden="true" /> {label}
+                <span aria-disabled="true" className="flex flex-wrap items-center gap-2 rounded-lg border border-white/20 px-4 py-3 text-sm font-semibold">
+                  <Navigation size={18} aria-hidden="true" /> Yol Tarifi Al
                   <span className="ml-auto text-xs font-medium text-slate-300">Link teyit ediliyor</span>
                 </span>
-              ))}
+              )}
+              <div className="grid grid-cols-1 gap-3 min-[390px]:grid-cols-2">
+                <SocialLinks showLabels />
+              </div>
             </div>
           </div>
         </div>

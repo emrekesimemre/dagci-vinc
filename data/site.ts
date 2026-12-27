@@ -38,6 +38,8 @@ type Site = {
   brandName: string;
   businessLegalName: string;
   brandSubline: string;
+  sloganShort: string;
+  sloganCorporate: string;
   city: string;
   primaryDistrict: string;
   phoneDisplay: string;
@@ -47,7 +49,8 @@ type Site = {
   address: string;
   workingHours: string;
   googleRating: string;
-  instagramUrl: string | null;
+  instagramUrl: string;
+  facebookUrl: string;
   googleMapsUrl: string | null;
   services: Service[];
   equipment: Equipment[];
@@ -63,6 +66,8 @@ export const site: Site = {
   brandName: "DAĞCI VİNÇ",
   businessLegalName: "Gönen DAĞCI VİNÇ",
   brandSubline: "GÖNEN",
+  sloganShort: "Yükünüzü hafife alıyoruz.",
+  sloganCorporate: "Sağlam hizmet, sağlam ekipman, sağlam iş gücü.",
   city: "Balıkesir",
   primaryDistrict: "Gönen",
   phoneDisplay: "0531 346 78 98",
@@ -76,7 +81,8 @@ export const site: Site = {
   // Gece çalışma ve ek ücret koşullarını müşteriden teyit et.
   workingHours: "7/24 Hizmet",
   googleRating: "5,0",
-  instagramUrl: null, // TODO: Gerçek Instagram profil bağlantısını ekle.
+  instagramUrl: "https://www.instagram.com/dagcivinc/",
+  facebookUrl: "https://www.facebook.com/gonendagcivinc/",
   googleMapsUrl: null, // TODO: Google Haritalar işletme profil bağlantısını ekle.
   services: [
     { slug: "vinc-kiralama", name: "Vinç Kiralama" },
