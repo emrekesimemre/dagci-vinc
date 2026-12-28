@@ -33,13 +33,13 @@ export default function ContactSection() {
               href={site.googleMapsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`Google puanı ${site.googleRating} yıldız. ${site.businessLegalName} profilini Google Haritalar’da aç (yeni sekme)`}
+              aria-label={`Örnek puan ${site.googleRating} yıldız. Balıkesir’i Google Haritalar’da aç (yeni sekme)`}
               className="inline-flex w-fit items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2 text-sm font-bold transition-colors hover:border-signal focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-signal"
             >
-              Google {site.googleRating} <Star className="size-4 fill-signal text-signal" aria-hidden="true" />
+              Örnek Puan {site.googleRating} <Star className="size-4 fill-signal text-signal" aria-hidden="true" />
             </a>
             <div>
-              <h3 className="font-heading text-3xl font-bold">{site.primaryDistrict}, {site.city}</h3>
+              <h3 className="font-heading text-3xl font-bold">{site.city}</h3>
               <p className="mt-2 text-sm leading-relaxed text-balance text-slate-300">{site.sloganCorporate}</p>
             </div>
             <div className="grid gap-3">

@@ -66,7 +66,7 @@ export default function PrivacyPage() {
         <aside className="rounded-xl border border-slate-200 bg-surface p-6 md:p-8">
           <h2 className="section-heading text-2xl md:text-2xl">Veri sorumlusu</h2>
           <address className="mt-6 space-y-5 text-sm leading-relaxed not-italic">
-            <strong>{site.businessLegalName}</strong>
+            <strong>{site.businessLegalName} (Demo)</strong>
             <p className="flex gap-3"><MapPin className="size-5 shrink-0" aria-hidden="true" />{site.address}</p>
             <a href={site.phoneHref} className="flex items-center gap-3 hover:underline">
               <Phone size={18} aria-hidden="true" />{site.phoneDisplay}

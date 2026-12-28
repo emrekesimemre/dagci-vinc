@@ -10,13 +10,13 @@ export default function DistrictsSection() {
         <div className="bg-tech-grid mt-8 flex flex-wrap items-center justify-between gap-6 rounded-xl bg-navy p-6 text-white md:p-9">
           <h3 className="flex items-center gap-3 font-heading text-2xl font-bold md:text-3xl">
             <MapPin className="text-signal" aria-hidden="true" />
-            {site.primaryDistrict} (Merkez)
+            {site.city} (Merkez)
           </h3>
           <div className="flex grow flex-wrap gap-3 text-sm sm:grow-0">
             <a href={site.phoneHref} className="call-button h-12 grow px-5">
               <Phone size={18} aria-hidden="true" /> Hemen Ara
             </a>
-            <a href={createWhatsAppUrl("Merhaba, Gönen'de vinç veya forklift kiralamak için fiyat alabilir miyim?")} className="whatsapp-button h-12 grow px-5">
+            <a href={createWhatsAppUrl("Merhaba, Balıkesir'de vinç veya forklift kiralamak için fiyat alabilir miyim?")} className="whatsapp-button h-12 grow px-5">
               <MessageCircle size={20} aria-hidden="true" /> WhatsApp
             </a>
           </div>

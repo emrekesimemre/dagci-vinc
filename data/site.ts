@@ -61,29 +61,24 @@ type Site = {
 };
 
 export const site: Site = {
-  // TODO: Alan adı alındığında www ve sondaki / olmadan kesin adresi yaz.
-  siteUrl: "https://gonendagcivinc.com",
-  brandName: "DAĞCI VİNÇ",
-  businessLegalName: "Gönen DAĞCI VİNÇ",
-  brandSubline: "GÖNEN",
-  sloganShort: "Yükünüzü hafife alıyoruz.",
-  sloganCorporate: "Sağlam hizmet, sağlam ekipman, sağlam iş gücü.",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL?.trim().replace(/\/+$/, "") || "https://ornek-vinc-demo.pages.dev",
+  brandName: "ÖRNEK VİNÇ",
+  businessLegalName: "Örnek Vinç",
+  brandSubline: "VİNÇ & FORKLİFT",
+  sloganShort: "Güvenilir kaldırma, hızlı saha desteği.",
+  sloganCorporate: "Planlı çalışma, güvenli ekipman, zamanında teslim.",
   city: "Balıkesir",
-  primaryDistrict: "Gönen",
-  phoneDisplay: "0531 346 78 98",
-  phoneHref: "tel:+905313467898",
-  whatsappNumber: "905313467898", // TODO: WhatsApp numarasının aynı olduğunu teyit et.
-  email: "dagcivinc@hotmail.com", // TODO: sitede açıkça gösterilsin mi yoksa gizlensin mi teyit edilecek
-  // TODO: Adresi müşteriden teyit et. Google profili "Gündoğdu, 235. Sk., 10900 Gönen/Balıkesir",
-  // WhatsApp profili "Gündoğdu, 261. Sk. No:71, 10900 Gönen/Balıkesir".
-  address: "Gündoğdu, 235. Sk., 10900 Gönen/Balıkesir",
-  // TODO: Google İşletme Profilinde "24 saat açık" görünüyor.
-  // Gece çalışma ve ek ücret koşullarını müşteriden teyit et.
+  primaryDistrict: "Merkez",
+  phoneDisplay: "0500 000 00 00",
+  phoneHref: "tel:+905000000000",
+  whatsappNumber: "905000000000",
+  email: "info@ornekvinc.example",
+  address: "Örnek Mah. Sanayi Cad. No: 10, Balıkesir",
   workingHours: "7/24 Hizmet",
   googleRating: "5,0",
-  instagramUrl: "https://www.instagram.com/dagcivinc/",
-  facebookUrl: "https://www.facebook.com/gonendagcivinc/",
-  googleMapsUrl: "https://maps.app.goo.gl/F5KyohboaQwsAPtK7",
+  instagramUrl: "https://www.instagram.com/",
+  facebookUrl: "https://www.facebook.com/",
+  googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Bal%C4%B1kesir",
   services: [
     { slug: "vinc-kiralama", name: "Vinç Kiralama" },
     { slug: "forklift-kiralama", name: "Forklift Kiralama" },
@@ -96,7 +91,6 @@ export const site: Site = {
       description: "Ağır yük ve şantiye işleri için çift kırma vinç desteği sunuyoruz.",
       features: ["Makine kaldırma ve taşıma", "Konteyner taşıma", "Şantiyede yük kaldırma"],
       whatsappMessage: "Merhaba, çift kırma vinç kiralamak istiyorum. Uygun tonaj ve fiyat hakkında bilgi alabilir miyim?",
-      // TODO: Araç sayısını, bom uzunluğunu, erişim yüksekliğini ve sepetli vinç/aparat durumunu teyit et.
     },
     {
       slug: "forklift-kiralama",
@@ -105,7 +99,6 @@ export const site: Site = {
       description: "Depo ve fabrika içindeki paletli yüklerinizi forkliftle taşıyoruz.",
       features: ["Paletli yük indirme ve bindirme", "Depo içi taşıma", "Fabrika içi taşıma"],
       whatsappMessage: "Merhaba, forklift kiralamak istiyorum. Kaldırma kapasitesi ve fiyat hakkında bilgi alabilir miyim?",
-      // TODO: Araç sayısını ve kaldırma kapasitesini teyit et.
     },
   ],
   workTypes: [
@@ -134,19 +127,17 @@ export const site: Site = {
       whatsappMessage: "Merhaba, şantiyedeki vinç çalışması için fiyat alabilir miyim?",
     },
     {
-      // TODO: Sitede aktif olarak öne çıkarılacak mı teyit et.
       slug: "celik",
       name: "Projeli Çelik Yapılar",
       description: "Çelik yapı projelerinde parçaların kaldırılmasına destek veriyoruz.",
       whatsappMessage: "Merhaba, çelik yapı projem için vinç desteği ve fiyat bilgisi alabilir miyim?",
     },
   ],
-  // TODO: Operatör, sertifika ve deneyim bilgilerini teyit et.
   districts: [
     {
       slug: "manyas-vinc-kiralama",
       name: "Manyas",
-      seoTitle: "Manyas Vinç ve Forklift Kiralama | Gönen DAĞCI VİNÇ",
+      seoTitle: "Manyas Vinç ve Forklift Kiralama | Örnek Vinç",
       seoDescription: "Manyas’ta tarım makineleri, silo parçaları ve konteynerler için çift kırma vinç, depo yükleri için forklift kiralama ve sevk planlaması.",
       heroTitle: "Manyas Vinç ve Forklift Kiralama",
       heroSubtitle: "Tarla yolundan depo kapısına kadar çalışma alanını birlikte değerlendirelim. Makineniz, konteyneriniz veya paletli yükünüz için uygun aracı planlayalım.",
@@ -160,8 +151,7 @@ export const site: Site = {
         "Kırsal yapıların yanına konteyner yerleştirme",
         "Paletli tarım malzemelerini forkliftle depoya taşıma",
       ],
-      // TODO: Manyas için gerçek sevk koşullarını ve süreyi teyit et.
-      distanceNote: "Köy veya mahalle adını ve son yol ayrımının konumunu paylaşın. Gönen’den çıkış saatini yol ve saha durumuna göre birlikte netleştirelim.",
+      distanceNote: "Köy veya mahalle adını ve son yol ayrımının konumunu paylaşın. Merkez’den çıkış saatini yol ve saha durumuna göre birlikte netleştirelim.",
       faqs: [
         { question: "Manyas’ta köy adresi için konum yeterli mi?", answer: "Konumun yanında dar geçitleri, varsa alternatif girişi ve yolun son bölümünü tarif etmeniz sevk planını kolaylaştırır." },
         { question: "Silo parçası için hangi ölçüleri iletmeliyim?", answer: "Parçanın boyutlarını, ağırlığını ve yerleştirileceği yüksekliği paylaşın. Vinç ile silo arasındaki alanı gösteren bir fotoğraf da ekleyebilirsiniz." },
@@ -169,7 +159,7 @@ export const site: Site = {
       ],
       whatsappMessage: "Merhaba, Manyas'ta vinç kiralamak için fiyat alabilir miyim?",
       meta: {
-        title: "Manyas Vinç Kiralama | DAĞCI VİNÇ",
+        title: "Manyas Vinç Kiralama | Örnek Vinç",
         description: "Manyas’ta vinç kiralama için işin yapılacağı konumu ve tarihi paylaşarak fiyat alın.",
       },
     },
@@ -190,7 +180,6 @@ export const site: Site = {
         "Sanayi tesislerine makine nakliyesi",
         "Şantiye konteynerlerini yükleme ve yerleştirme",
       ],
-      // TODO: Biga güzergâhında sevk süresini ve koşullarını teyit et.
       distanceNote: "Biga’daki montaj ekibinin sahaya giriş saati belliyse teklif aşamasında bildirin. Nakliye ve vinç için uygun saatleri ayrı ayrı teyit edelim.",
       faqs: [
         { question: "Biga’daki çelik montajı için proje çizimi gönderebilir miyim?", answer: "Evet. Parçanın konumunu, ölçülerini ve montaj kotunu gösteren ilgili kesiti, parça ağırlığıyla birlikte iletebilirsiniz." },
@@ -199,14 +188,14 @@ export const site: Site = {
       ],
       whatsappMessage: "Merhaba, Biga'da vinç kiralamak istiyorum. Fiyat bilgisi paylaşabilir misiniz?",
       meta: {
-        title: "Biga Vinç Kiralama | DAĞCI VİNÇ",
-        description: "Biga’da planladığınız iş için vinç kiralama seçeneklerini ve uygun tarihleri DAĞCI VİNÇ ile görüşün.",
+        title: "Biga Vinç Kiralama | Örnek Vinç",
+        description: "Biga’da planladığınız iş için vinç kiralama seçeneklerini ve uygun tarihleri Örnek Vinç ile görüşün.",
       },
     },
     {
       slug: "bandirma-vinc-kiralama",
       name: "Bandırma",
-      seoTitle: "Bandırma Forklift ve Vinç Kiralama | DAĞCI VİNÇ",
+      seoTitle: "Bandırma Forklift ve Vinç Kiralama | Örnek Vinç",
       seoDescription: "Bandırma’daki fabrika, depo ve lojistik sahalarında palet indirme, makine taşıma ve konteyner yerleştirme için forklift veya vinç talep edin.",
       heroTitle: "Bandırma Vinç ve Forklift Kiralama",
       heroSubtitle: "Depoda palet boşaltma, fabrikada makine taşıma veya lojistik sahasında konteyner kaldırma için yükünüzü ve teslim saatini paylaşın.",
@@ -220,7 +209,6 @@ export const site: Site = {
         "Fabrika makinelerini kaldırma ve yer değiştirme",
         "Konteynerleri araçtan indirip sahaya yerleştirme",
       ],
-      // TODO: Bandırma sevk planını ve gerçek süreyi teyit et.
       distanceNote: "Depoda randevulu mal kabulü varsa saat aralığını ve kullanılacak kapıyı belirtin. Sevki aracın geliş programına göre planlayalım.",
       faqs: [
         { question: "Bandırma’da palet boşaltma için toplam yükü yazmam yeterli mi?", answer: "Palet sayısını, tek paletin en yüksek ağırlığını ve ölçülerini de paylaşın. Yüklerin aynı noktaya mı yoksa farklı bölümlere mi gideceğini belirtin." },
@@ -229,16 +217,16 @@ export const site: Site = {
       ],
       whatsappMessage: "Merhaba, Bandırma'daki işim için vinç kiralama teklifi alabilir miyim?",
       meta: {
-        title: "Bandırma Vinç Kiralama | DAĞCI VİNÇ",
+        title: "Bandırma Vinç Kiralama | Örnek Vinç",
         description: "Bandırma’daki vinç kiralama ihtiyacınız için telefon veya WhatsApp üzerinden teklif isteyin.",
       },
     },
   ],
-  gallery: [], // TODO: Müşteriden gelen WebP fotoğrafları ve açıklamalarını ekle.
+  gallery: [],
   faqs: [
     {
       question: "Hangi ilçelerde hizmet veriyorsunuz?",
-      answer: "Gönen, Manyas, Biga ve Bandırma’da vinç ve forklift kiralama hizmeti veriyoruz.",
+      answer: "Balıkesir, Manyas, Biga ve Bandırma’da vinç ve forklift kiralama hizmeti veriyoruz.",
     },
     {
       question: "Fiyat almak için hangi bilgileri paylaşmalıyım?",
@@ -247,12 +235,10 @@ export const site: Site = {
     {
       question: "İşim için vinç mi, forklift mi kiralamalıyım?",
       answer: "Yükün boyutlarını ve çalışma alanını tarif ederek uygun araç hakkında bilgi alabilirsiniz.",
-      // TODO: Doğrulanan araç türlerini ve kapasite bilgilerini ekle.
     },
     {
       question: "Gece çalışması için nasıl planlama yapabilirim?",
       answer: "İstediğiniz tarih ve saat için uygunluğu ve ücret koşullarını telefonla sorabilirsiniz.",
-      // TODO: Gece çalışma koşullarını teyit ettikten sonra güncelle.
     },
   ],
 };

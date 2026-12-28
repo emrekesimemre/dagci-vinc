@@ -10,7 +10,7 @@ export default function Hero() {
           <div className="mb-5 flex items-center gap-4 text-xs font-bold sm:mb-6 sm:text-sm">
             <span className="flex items-center gap-2 tracking-[0.1em] text-signal uppercase">
               <MapPin size={17} strokeWidth={2.4} aria-hidden="true" />
-              {site.primaryDistrict}, {site.city}
+              {site.city}
             </span>
             <span className="h-4 w-px bg-white/25" aria-hidden="true" />
             <span className="flex items-center gap-2">
@@ -22,13 +22,13 @@ export default function Hero() {
             id="hero-title"
             className="font-heading text-[clamp(2rem,9.6vw,4rem)] leading-[1.055] font-extrabold tracking-[-0.035em] lg:text-[min(4.65vw,4.25rem)]"
           >
-            Gönen ve Çevresinde{" "}
+            Balıkesir ve Çevresinde{" "}
             <span className="block text-signal">Vinç &amp; Forklift</span>{" "}
             Kiralama
           </h1>
           <p className="mt-5 text-sm font-bold text-signal sm:text-base">{site.sloganShort}</p>
           <p className="mt-2 max-w-[32rem] text-base leading-relaxed font-medium text-slate-300 sm:text-lg">
-            Gönen, Manyas, Biga ve Bandırma&apos;da 8, 10 ve 35 tonluk çift kırma vinç ve forklift kiralıyoruz.
+            Balıkesir, Manyas, Biga ve Bandırma&apos;da 8, 10 ve 35 tonluk çift kırma vinç ve forklift kiralıyoruz.
           </p>
           <div className="mt-7 flex flex-wrap gap-2.5 text-sm sm:mt-9 sm:gap-4 sm:text-base">
             <a

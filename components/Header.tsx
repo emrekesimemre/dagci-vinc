@@ -68,7 +68,7 @@ function HeaderContent() {
             aria-hidden="true"
             className="grid h-10 w-11 -skew-x-9 place-items-center rounded-sm bg-signal text-[1.6rem] leading-none font-extrabold tracking-[-0.06em] text-navy lg:h-11 lg:w-12 lg:text-[1.8rem]"
           >
-            DV
+            ÖV
           </span>
           <span className="leading-none">
             <span className="block text-[1.4rem] font-extrabold tracking-tight lg:text-[1.65rem]">

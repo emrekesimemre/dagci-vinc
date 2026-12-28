@@ -28,7 +28,7 @@ export default function SocialLinks({ showLabels = false }: { showLabels?: boole
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`${site.businessLegalName} ${name} profili (yeni sekmede açılır)`}
+      aria-label={`${name} ana sayfası (yeni sekmede açılır)`}
       className={showLabels
         ? "inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-white/20 bg-midnight/40 text-sm font-semibold text-white transition-colors hover:border-signal hover:text-signal"
         : "grid size-11 place-items-center rounded-lg border border-white/20 text-white transition-colors hover:border-signal hover:text-signal"}

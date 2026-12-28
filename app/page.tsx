@@ -11,8 +11,8 @@ import StatsStrip from "@/components/StatsStrip";
 import JsonLd from "@/components/JsonLd";
 import { serviceAreas, site } from "@/data/site";
 
-const title = `Gönen Vinç ve Forklift Kiralama | ${site.brandName}`;
-const description = "Gönen, Manyas, Biga ve Bandırma’da 8, 10 ve 35 tonluk çift kırma vinç ve forklift kiralama. İşiniz için telefonla veya WhatsApp üzerinden fiyat alın.";
+const title = `Balıkesir Vinç ve Forklift Kiralama | ${site.brandName}`;
+const description = "Balıkesir, Manyas, Biga ve Bandırma’da 8, 10 ve 35 tonluk çift kırma vinç ve forklift kiralama. İşiniz için telefonla veya WhatsApp üzerinden fiyat alın.";
 
 export const metadata: Metadata = {
   title, description,
@@ -31,19 +31,16 @@ const localBusiness = {
   url: `${site.siteUrl}/`,
   telephone: site.phoneHref.slice(4),
   email: site.email,
-  // TODO: Google ve WhatsApp profillerindeki sokak farkını müşteriyle teyit et.
   address: {
     "@type": "PostalAddress",
-    streetAddress: site.address.split(", 10900")[0],
+    streetAddress: site.address.split(",")[0],
     addressLocality: site.primaryDistrict,
     addressRegion: site.city,
-    postalCode: "10900",
     addressCountry: "TR",
   },
   hasMap: site.googleMapsUrl,
-  sameAs: [site.instagramUrl, site.facebookUrl].filter((url) => url.trim()),
+  sameAs: [],
   areaServed: serviceAreas,
-  // TODO: Gece çalışma koşullarını ve 7/24 hizmet bilgisini teyit et.
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
     dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],

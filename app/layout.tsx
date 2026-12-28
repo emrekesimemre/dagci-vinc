@@ -23,6 +23,7 @@ const sans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   metadataBase: new URL(site.siteUrl),
   title: site.businessLegalName,
   openGraph: {
@@ -30,7 +31,6 @@ export const metadata: Metadata = {
     locale: "tr_TR",
     siteName: site.businessLegalName,
   },
-  // TODO: 5. Adım'da public/og-image.png 1200x630 eklenecek.
   twitter: { card: "summary_large_image" },
 };
 

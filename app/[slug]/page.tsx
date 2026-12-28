@@ -37,7 +37,7 @@ export default async function DistrictPage({ params }: PageProps<"/[slug]">) {
   const url = `${site.siteUrl}/${slug}/`;
   const label = `${name} Vinç Kiralama`;
   const links = [
-    { href: "/", text: "Gönen (Ana Sayfa)" },
+    { href: "/", text: "Balıkesir (Ana Sayfa)" },
     ...site.districts.filter((d) => d.slug !== slug).map((d) => ({
       href: `/${d.slug}/`, text: `${d.name} Vinç Kiralama`,
     })),

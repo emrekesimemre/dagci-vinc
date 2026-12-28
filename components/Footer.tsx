@@ -10,12 +10,11 @@ export default function Footer() {
       <div className="site-width grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1fr_1.15fr_1fr]">
         <div className="sm:col-span-2 lg:col-span-1">
           <LogoLink className="flex w-fit items-center gap-4 font-heading font-extrabold">
-            {/* TODO: Yuvarlak logo geldiğinde bu alanı public/logo.webp ile değiştir. */}
             <span
               aria-hidden="true"
               className="grid size-18 place-items-center rounded-full border-2 border-signal text-3xl text-signal italic"
             >
-              DV
+              ÖV
             </span>
             <p className="text-2xl text-white">
               {site.brandName}
@@ -25,7 +24,7 @@ export default function Footer() {
             </p>
           </LogoLink>
           <p className="mt-5 max-w-sm leading-relaxed">
-            Gönen, Manyas, Biga ve Bandırma&apos;da çift kırma vinç ve forklift
+            Balıkesir, Manyas, Biga ve Bandırma&apos;da çift kırma vinç ve forklift
             kiralama hizmeti sunuyoruz.
           </p>
           <div className="mt-4 flex gap-3">
@@ -111,6 +110,9 @@ export default function Footer() {
           Tasarım ve Geliştirme: Emre Kesim
         </a>
       </div>
+      <p className="site-width pb-6 text-center text-xs text-slate-400">
+        Satış demosudur; firma adı, telefon, adres ve puan bilgileri temsilidir.
+      </p>
     </footer>
   );
 }

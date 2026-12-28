@@ -4,9 +4,8 @@ import { ArrowLeft } from "lucide-react";
 import ContactActions from "@/components/ContactActions";
 
 export const metadata: Metadata = {
-  title: "Sayfa bulunamadı | Gönen DAĞCI VİNÇ",
+  title: "Sayfa bulunamadı | Örnek Vinç",
   alternates: { canonical: "/404/" },
-  robots: { index: false },
 };
 
 export default function NotFound() {

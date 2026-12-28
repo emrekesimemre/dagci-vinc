@@ -9,14 +9,14 @@ const stats = [
   },
   {
     icon: MapPinned,
-    title: `${serviceAreas.length} İlçe`,
+    title: `${serviceAreas.length} Bölge`,
     description: serviceAreas.join(", "),
   },
   {
     icon: BadgeCheck,
     title: (
       <>
-        Google {site.googleRating}
+        Örnek Puan {site.googleRating}
         <Star aria-label="yıldız" className="size-6 fill-signal text-signal" />
       </>
     ),

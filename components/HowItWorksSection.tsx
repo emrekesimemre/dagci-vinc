@@ -15,7 +15,7 @@ const steps = [
   {
     icon: HardHat,
     title: "Zamanında Saha Desteği",
-    text: "Belirlenen saatte Gönen merkezli ekiple güvenli kaldırma ve taşıma başlatılsın.",
+    text: "Belirlenen saatte bölge merkezli ekiple güvenli kaldırma ve taşıma başlatılsın.",
   },
 ];
 
